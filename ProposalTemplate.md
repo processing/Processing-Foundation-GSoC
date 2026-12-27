@@ -22,7 +22,7 @@ First, please list your:
 * Optional: website, portfolio, blog, etc
 
 > [!IMPORTANT]  
-> If you have not already said hello in one of the online community spaces, make sure you do so before the application deadline on March 31st. The recommended place to start is [this Discourse thread](https://discourse.processing.org/t/gsoc-2026-join-the-processing-foundation-as-a-summer-of-code-contributor/47450). Merged GitHub PRs are **not required**, and if you make Pull Requests on GitHub, ensure they follow contributor guidelines. PRs (and any other activity in online community spaces) that consistently ignore contribution and community guidelines can actually make your proposal less likely to succeed.
+> If you have not already said hello in one of the online community spaces, make sure you do so before the application deadline. The recommended place to start is [this Discourse thread](https://discourse.processing.org/t/gsoc-2026-join-the-processing-foundation-as-a-summer-of-code-contributor/47450). Merged GitHub PRs are **not required**, and if you make Pull Requests on GitHub, ensure they follow contributor guidelines. PRs (and any other activity in online community spaces) that consistently ignore contribution and community guidelines can actually make your proposal less likely to succeed.
 
 ## Short bio
 
