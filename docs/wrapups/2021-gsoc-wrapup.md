@@ -26,8 +26,8 @@ mentored by Jiwon Shin (GSOC 2019); advised by [Inwha Yeom](https://web.archive.
 
 I set out to translate parts of the p5.js website into Korean, as well as to conceive a new navigation structure that could be used for the website’s ‘Learn’ page. I translated the ‘Reference’ section of the p5.js website, standardized the wordings and format for the language JSON file, and created an entirely new website design for the p5.js website.
 
-- [Click here for an in-depth article about the project](/web/20251011135635/https://medium.com/processing-foundation/summer-21-translations-coding-and-webdev-oh-my-cc1a2d6bc65f)
-- [Click here for GitHub (Translations)](https://web.archive.org/web/20251011135635/https://github.com/processing/p5.js-website)
+- [Click here for an in-depth article about the project](https://medium.com/processing-foundation/summer-21-translations-coding-and-webdev-oh-my-cc1a2d6bc65f)
+- [Click here for GitHub (Translations)](https://github.com/processing/p5.js-website-legacy)
 - [Click here for GitHub (Prototype Website)](https://web.archive.org/web/20251011135635/https://github.com/jhongover9000/jhongover9000.github.io/tree/main/p5-testSite)
 - [Click here for prototype p5.js website homepage](https://web.archive.org/web/20251011135635/https://jhongover9000.github.io/p5-testSite/homePage.html)
 
@@ -77,8 +77,8 @@ mentored by Elgin-Skye McLaren (GSOC 2018) and Grace Kwon
 
 This project includes a visual narrative website titled “about Me You & Us,” a project handbook, and a GitHub repository. The visual narrative website features intimate stories about members of the Japanese diaspora in the United States. The narratives are told through interactive p5.js sketches with audio, text, and photography. With this website as an example, the project handbook will guide activists, artists, designers, and beginner coders through the conceptual and technical development of the visual narrative website.
 
-- [Click here for visual narrative website](https://web.archive.org/web/20251011135635/https://niki-ito.github.io/activism-through-storytelling-with-code/)
-- [Click here for project handbook](https://web.archive.org/web/20251011135635/https://niki-ito.github.io/activism-through-storytelling-with-code/handbook/index.html)
+- [Click here for visual narrative website](https://niki-ito.github.io/activism-through-storytelling-with-code/)
+- [Click here for project handbook](https://niki-ito.github.io/activism-through-storytelling-with-code/handbook/index.html)
 
 ## Aditya Siddheshwar
 
@@ -96,7 +96,7 @@ mentored by Nick McIntyre and Jithin KS (GSOC 2018)
 
 p5.teach is an addon library for teaching math through animations and simulations. It provides educators with tools to make interactive animated sketches that can support learning in the remote environment. p5.teach has a user-friendly API for creating text, TeX, and shape animations. It also includes control buttons for timelines and SVG plotting methods for graphs.
 
-- [Click here for work product report](https://web.archive.org/web/20251011135635/https://gist.github.com/two-ticks/4dda385f078abe5ac63cba98eac30e5d)
+- [Click here for work product report](https://gist.github.com/two-ticks/4dda385f078abe5ac63cba98eac30e5d)
 - [Click here for discourse post](https://web.archive.org/web/20251011135635/https://discourse.processing.org/t/animating-maths-in-p5-js/31583)
 - [Click here for API reference](https://web.archive.org/web/20251011135635/https://github.com/two-ticks/p5.teach.js/blob/GSoC'21/api_reference.md)
 
@@ -211,7 +211,7 @@ The idea for this process was to use a first quarter or semester course in Swift
 The end result is a brand new Playground textbook, many new examples, and a framework that is far better documented, more stable, and feature rich.
 
 - [Click here for an in-depth article about the project](https://medium.com/processing-foundation/moving-swiftprocessing-forward-209e9e90eb78)
-- [Click here for GitHub](https://gist.github.com/masoodkamandy/5f92e756489d884a022f88f2fe679de8)
+- [Click here for GitHub](https://gist.github.com/bluekamandy/5f92e756489d884a022f88f2fe679de8)
 
 ## **Satya Sai Bhushan Tambabathula**
 
@@ -239,7 +239,7 @@ mentored by Aditya Rana
 
 For this project, I added a new Hindi translation feature to the p5.js website. Due to internationalization (i18n), the p5.js website is built from templates that retrieve the text content from data files. The entire site is built with Node JS, Handlebars, and Grunt. There are three kinds of pages — References, Examples, and other web pages — and each works differently. References pages are built in English and swapped to other languages using JS on the front end. Translation content is stored in a JSON object. For every new page, we needed to create a key-value pair in the hi.yml file. A single JS template was also needed. Examples pages are built from templates with Handlebars, while examples are stored in JS files. To implement i18n, new templates were created specifically for the Hindi language, so that Examples were rendered properly. Other pages are built from templates in which Handlebars point to the content in the actual language when rendered.
 
-- [Click here for GitHub](https://github.com/processing/p5.js-website/pull/1071)
+- [Click here for GitHub](https://github.com/processing/p5.js-website-legacy/pull/1071)
 
 ---
 
