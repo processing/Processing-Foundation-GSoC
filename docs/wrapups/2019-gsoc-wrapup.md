@@ -12,13 +12,13 @@ This summer was the Processing Foundation’s eighth year participating in Googl
 
 ## Rachel Lim
 
-### [Search Bar for Sketches in the p5.js Web Editor](/web/20251011135613/https://medium.com/processing-foundation/search-bar-for-sketches-in-the-p5-js-web-editor-e6e9cda3909d)
+### [Search Bar for Sketches in the p5.js Web Editor](https://web.archive.org/web/20251011135613/https://medium.com/processing-foundation/search-bar-for-sketches-in-the-p5-js-web-editor-e6e9cda3909d)
 
 mentored by Cassie Tarakajian
 
 This project provided more convenience for organizing and retrieving sketches within an individual account through a search bar and a collections tab. Inspired by my classmates (and myself!), who love to keep the playful titles but have extreme difficulty finding anything because we’re unwilling to change them.
 
-[Click here for Rachel’s article on her project](/web/20251011135613/https://medium.com/processing-foundation/search-bar-for-sketches-in-the-p5-js-web-editor-e6e9cda3909d)
+[Click here for Rachel’s article on her project](https://web.archive.org/web/20251011135613/https://medium.com/processing-foundation/search-bar-for-sketches-in-the-p5-js-web-editor-e6e9cda3909d)
 
 [Click here for Work Product Report](https://web.archive.org/web/20251011135613/https://github.com/raclim/p5.js/blob/rachellim/developer_docs/project_wrapups/rachellim_gsoc_2019.md)
 
@@ -26,13 +26,13 @@ This project provided more convenience for organizing and retrieving sketches wi
 
 ## Sanket Singh
 
-### [Advancing p5.js’s WebGL mode](/web/20251011135613/https://medium.com/processing-foundation/advancing-p5-jss-webgl-mode-8b987ddfd4bf)
+### [Advancing p5.js’s WebGL mode](https://web.archive.org/web/20251011135613/https://medium.com/processing-foundation/advancing-p5-jss-webgl-mode-8b987ddfd4bf)
 
 mentored by Adam Ferriss
 
 WebGL is a web version on OpenGL, i.e a 3D engine. It allows you to make 3D materials in the browser, using JavaScript. It is rendered using the GPU and thus is more performant than regular canvas, so it is also used for 2D games. This project aims to implement some new functionalities for p5.js using WebGL, to expand the current functionality related to lighting, to introduce younger artists to the fabulous world of Computer Graphics.
 
-[Click here for Sanket Singh’s article about his project](/web/20251011135613/https://medium.com/processing-foundation/advancing-p5-jss-webgl-mode-8b987ddfd4bf)
+[Click here for Sanket Singh’s article about his project](https://web.archive.org/web/20251011135613/https://medium.com/processing-foundation/advancing-p5-jss-webgl-mode-8b987ddfd4bf)
 
 Click the links below for Github:
 
@@ -46,13 +46,13 @@ Click the links below for Github:
 
 ## Jiwon Shin
 
-### [Updating and Improving p5.Serial](/web/20251011135613/https://medium.com/processing-foundation/updating-and-improving-p5-serial-9e38f70946ba)
+### [Updating and Improving p5.Serial](https://web.archive.org/web/20251011135613/https://medium.com/processing-foundation/updating-and-improving-p5-serial-9e38f70946ba)
 
 mentored by Shawn Van Every
 
 Originally developed by Shawn Van Every, p5.serial is a commonly used library to connect serial devices to p5.js sketches. Despite its wide use, it has not been actively maintained since 2017. Jiwon updated and made improvements to the functionality of the p5.serial library. [p5.serialport](https://web.archive.org/web/20251011135613/https://github.com/p5-serial/p5.serialport) is now capable of connecting multiple microcontrollers over multiple web clients and [p5.serialcontrol](https://web.archive.org/web/20251011135613/https://github.com/p5-serial/p5.serialcontrol/releases/tag/0.1.1) desktop application was re-designed and updated to match the newly developed functionalities.
 
-[Click here for Jiwon Shin’s article about her project](/web/20251011135613/https://medium.com/processing-foundation/updating-and-improving-p5-serial-9e38f70946ba)
+[Click here for Jiwon Shin’s article about her project](https://web.archive.org/web/20251011135613/https://medium.com/processing-foundation/updating-and-improving-p5-serial-9e38f70946ba)
 
 - [p5.serialport](https://web.archive.org/web/20251011135613/https://github.com/p5-serial/p5.serialport) — A p5.js library that enables communication between your p5 sketch and Arduino (or another serial enabled device).
 - [p5.serialcontrol](https://web.archive.org/web/20251011135613/https://github.com/p5-serial/p5.serialcontrol) — GUI (Electron) application for use with p5.serialport
@@ -60,51 +60,38 @@ Originally developed by Shawn Van Every, p5.serial is a commonly used library to
 
 ## Ashneel Das
 
-### [Visualizing STEM education with Dynamic Learning](/web/20251011135613/https://medium.com/processing-foundation/visualizing-stem-education-with-dynamic-learning-4106748c6fcd)
+### [Visualizing STEM education with Dynamic Learning](https://web.archive.org/web/20251011135613/https://medium.com/processing-foundation/visualizing-stem-education-with-dynamic-learning-4106748c6fcd)
 
 mentored by Nick McIntyre
 
 This project will improve and extend Dynamic Learning, a project created by Jithin KS as part of his 2018 Google Summer of Code project. Dynamic Learning is a platform in which teachers and programmers can collaborate with one another to create visualizations of common STEM topics. My project will improve this application by focusing on three major areas of extension: interface changes and responsiveness, integration with other software, and classroom usability improvements. I will also add a few miscellaneous improvements towards the end of the project.
 
-[Click here for Ashneel’s article about his project](/web/20251011135613/https://medium.com/processing-foundation/visualizing-stem-education-with-dynamic-learning-4106748c6fcd)
+[Click here for Ashneel’s article about his project](https://web.archive.org/web/20251011135613/https://medium.com/processing-foundation/visualizing-stem-education-with-dynamic-learning-4106748c6fcd)
 
-[e407a11](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/e407a11cf36da26cf57abbc849542e3e35420fef)
-
-[c7f6e84](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/c7f6e84d0e35fde586dd42cb44d36ea628387853)
-
-[cf66230](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/cf66230c0c4a00012e294ecddd0551ca24776203)
-
-[9b6c881](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/9b6c88121a397b453876e4f204744551255015e4)
-
-[2941433](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/2941433e4a709723af40dda0bb0ae4a487926b20)
-
+- [e407a11](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/e407a11cf36da26cf57abbc849542e3e35420fef)
+- [c7f6e84](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/c7f6e84d0e35fde586dd42cb44d36ea628387853)
+- [cf66230](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/cf66230c0c4a00012e294ecddd0551ca24776203)
+- [9b6c881](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/9b6c88121a397b453876e4f204744551255015e4)
+- [2941433](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/2941433e4a709723af40dda0bb0ae4a487926b20)
 - Responsiveness in the lesson plan area.
-
-[642a328](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/642a328f8526bf002830e9c4fcb99e5c495513cd)
-
-[1ae750d](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/1ae750dee0058753028d4af3a903ed16743ce01c)
-
-[86f2a97](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/86f2a97332b9cb22cc3e69ba07c06c303032c071)
-
-[623e912](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/623e912925f05b3095d7bd0af83343d3e1f921a8)
-
-[d36a53e](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/d36a53ee8422a5a5041c64125f0382345d510275)
-
-[19b198e](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/19b198e6b5984c0746a089446ddd7e1bda4ff46e)
-
+- [642a328](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/642a328f8526bf002830e9c4fcb99e5c495513cd)
+- [1ae750d](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/1ae750dee0058753028d4af3a903ed16743ce01c)
+- [86f2a97](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/86f2a97332b9cb22cc3e69ba07c06c303032c071)
+- [623e912](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/623e912925f05b3095d7bd0af83343d3e1f921a8)
+- [d36a53e](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/d36a53ee8422a5a5041c64125f0382345d510275)
+- [19b198e](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/19b198e6b5984c0746a089446ddd7e1bda4ff46e)
 - Created a structured classroom environment.
+- [7ff4e81](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/7ff4e81083fbaac187afcf5ddda6971a10fe26a4)
 
-[7ff4e81](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/7ff4e81083fbaac187afcf5ddda6971a10fe26a4)
+## Alexandra Cheng & Oskar Garcia
 
 ![Alexandra is wearing a white sweater and checked scarf. She stands in a crosswalk in the sun.](images/2019/img-001.jpg)
 
 *Alexandra Cheng*
 
-![Oscar takes a selfie, while standing on a sidewalk. He wears a blue shirt and has glasses.](images/2019/img-002.jpg)
+![Oskar takes a selfie, while standing on a sidewalk. He wears a blue shirt and has glasses.](images/2019/img-002.jpg)
 
 *Oskar Garcia*
-
-## Alexandra Cheng & Oskar Garcia
 
 ### Math in Motion
 
@@ -124,11 +111,11 @@ mentored by Sharon De La Cruz
 
 I would love to help develop a javascript library that is flexible, intuitive and human; whose syntax resembles natural language more than programming language; that transforms programming into a fun conversation with the computer rather than a rigid set of logical commands.
 
-![](images/2019/img-003.jpg)
+## Arihant Parsoya
+
+![Arihant Parsoya standing in front of a mural painted pink, yellow, white, and black, wearing a white t-shirt and looking at the camera.](images/2019/img-003.jpg)
 
 *Arihant stands in front of a mural painted with the colors pink, yellow, white, and black. He is wearing a white t-shirt and looking directly at the camera.*
-
-## Arihant Parsoya
 
 ### Completing p5.py API and improving documentation
 
@@ -202,7 +189,7 @@ I proposed to work on the following:
 - Improve the project structure of Core Libraries and Library Template, and work on / look into the conversion of Libraries to kotlin.
 - For any android based application, the SDK Installer/Updater/Emulator play an important role in maintaining packages and essentially rendering the output of the app. For any open source project it is essential to keep the project developer oriented and hence, re-structuring the library and library template on android standards is important.
 
-[Click here for Deeraj’s article about his project](/web/20251011135613/https://medium.com/@deerajtheepshi/google-summer-of-code-2019-final-report-59513df76c72)
+[Click here for Deeraj’s article about his project](https://web.archive.org/web/20251011135613/https://medium.com/@deerajtheepshi/google-summer-of-code-2019-final-report-59513df76c72)
 
 [Click here for Github](https://github.com/DeerajTheepshi/processing-android/)
 
