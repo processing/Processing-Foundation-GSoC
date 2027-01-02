@@ -77,8 +77,8 @@ mentored by Elgin-Skye McLaren (GSOC 2018) and Grace Kwon
 
 This project includes a visual narrative website titled “about Me You & Us,” a project handbook, and a GitHub repository. The visual narrative website features intimate stories about members of the Japanese diaspora in the United States. The narratives are told through interactive p5.js sketches with audio, text, and photography. With this website as an example, the project handbook will guide activists, artists, designers, and beginner coders through the conceptual and technical development of the visual narrative website.
 
-- [Click here for visual narrative website](https://niki-ito.github.io/activism-through-storytelling-with-code/)
-- [Click here for project handbook](https://web.archive.org/web/20251011135635/https://niki-ito.github.io/activism-through-storytelling-with-code/handbook/index.html)
+- [Click here for visual narrative website](https://web.archive.org/web/20251011135635/https://niki-ito.github.io/activism-through-storytelling-with-code/)
+- [Click here for project handbook](https://niki-ito.github.io/activism-through-storytelling-with-code/handbook/index.html)
 
 ## Aditya Siddheshwar
 
