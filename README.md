@@ -36,7 +36,7 @@ This year is the **fourteenth year** that Processing Foundation participates GSo
 * [GSoC 2022 wrap-up post](./docs/wrapups/2022-gsoc-wrapup.md)
 * [GSoC 2021 wrap-up post](./docs/wrapups/2021-gsoc-wrapup.md)
 * [GSoC 2020 wrap-up post](./docs/wrapups/2020-gsoc-wrapup.md)
-* [GSoC 2019 wrap-up post](./docs/wrapups/2019-gsoc-wrapup.md)
+* [GSoC 2019 wrap-up post](./docs/2019/wrapup.md)
 * [GSoC 2018 wrap-up post](./docs/wrapups/2018-gsoc-wrapup.md)
 * [GSoC 2017 wrap-up post](./docs/wrapups/2017-gsoc-wrapup.md)
 * [GSoC 2015 wrap-up post](./docs/wrapups/2015-gsoc-wrapup.md)

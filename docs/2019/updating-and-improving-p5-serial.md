@@ -10,7 +10,7 @@ By [Jiwon Shin](http://jiwonshin.com/), Google Summer of Code 2019
 
 *This summer was the Processing Foundation’s eighth year participating in Google Summer of Code, where we work with students on open-source projects that range from software development to community outreach. Over the next few weeks, we’ll be posting articles written by some of the GSoC students, explaining their projects in detail. The series will conclude with a wrap-up post of all the work done by this year’s cohort.*
 
-![Screenshot of the view of p5.serialcontrol before the Google Summer of Code 2019 update (release alpha 6).](../images/2019/jiwon-shin-1.png)
+![Screenshot of the view of p5.serialcontrol before the Google Summer of Code 2019 update (release alpha 6).](images/jiwon-shin-1.png)
 
 *View of p5.serialcontrol before the Google Summer of Code 2019 update. [Release Alpha 6](https://github.com/p5-serial/p5.serialcontrol/releases/tag/0.0.6). From top to bottom, there is a text introducing the application, IP address, list of available ports, a drop-down menu for port selection, and a window for serial console.*
 
@@ -32,7 +32,7 @@ The first thing I wanted to do was allow for multiple serial device connections 
 
 I also wanted to allow the freedom of web clients to choose which of the connected serial devices to subscribe / listen to. This meant that each web client would need to individually keep track of the subscribed serial devices, and each serial device would need to know which web clients were connected to it.
 
-![3 instances of web clients are shown to have subscribed to different varieties of the 4 opened serial ports shown at bottom.](../images/2019/jiwon-shin-2.png)
+![3 instances of web clients are shown to have subscribed to different varieties of the 4 opened serial ports shown at bottom.](images/jiwon-shin-2.png)
 
 *Diagram showing connections between serial devices and web clients. At the top of the diagram, three instances of web clients are shown to have subscribed to different varieties of the four opened serial ports shown at the bottom of the diagram. The p5.SerialPort library is drawn in between the web client instances and connected serial ports as an intermediary, where it also keeps a master list of all connected web clients and serial ports.*
 
@@ -44,7 +44,7 @@ With the big goal of wanting to create multiple serial device connection functio
 
 ## The result
 
-![Screenshot of the view of the latest release. More description in caption.](../images/2019/jiwon-shin-3.png)
+![Screenshot of the view of the latest release. More description in caption.](images/jiwon-shin-3.png)
 
 *View of latest release of p5.serialcontrol. [Release Beta 1.1](https://github.com/p5-serial/p5.serialcontrol/releases/tag/0.1.1). It shows the application with the new accessible design in a yellow and grayscale color scheme. The application is visually divided into two columns. The left column contains the main tools of the application and shows, from top to bottom, a list of available serial ports with indications of connected ports, IP address, drop-down menu for port selection, and serial console panels for each of the connected serial ports. The right column shows a starter code generated depending on the number of connected serial ports and their names.*
 

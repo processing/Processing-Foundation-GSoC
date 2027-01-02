@@ -18,11 +18,11 @@ Before this project, I had never been involved with open source or programmed ou
 
 The first issue had a design that led to questions about its intention and implementation within the code, and was put on hold for further discussion. Although it was unable to be resolved, I learned that implementing design through code was not always straightforward; frequent communication between the programmer and designer is pivotal to the process.
 
-![Portfolio site page with a link triggering a pop-up modal when clicked](../images/2019/rachel-lim-1.gif)
+![Portfolio site page with a link triggering a pop-up modal when clicked](images/rachel-lim-1.gif)
 
 *Mock portfolio site with pop-up modals.*
 
-![A list of Hearthstone cards changing as a search term is being typed in the search bar.](../images/2019/rachel-lim-2.gif)
+![A list of Hearthstone cards changing as a search term is being typed in the search bar.](images/rachel-lim-2.gif)
 
 *Live search process through a list of Hearthstone cards.*
 
@@ -30,11 +30,11 @@ I also created a portfolio site with pop-up modals to understand React component
 
 ## *Search Bar*
 
-![Search bar with a light grey ‘clear’ button](../images/2019/rachel-lim-3.png)
+![Search bar with a light grey ‘clear’ button](images/rachel-lim-3.png)
 
 *Search bar in neutral state*
 
-![Search bar with a dark grey ‘clear’ button](../images/2019/rachel-lim-4.png)
+![Search bar with a dark grey ‘clear’ button](images/rachel-lim-4.png)
 
 *Search bar in active state*
 
@@ -42,7 +42,7 @@ I used designs uploaded to Zeplin as visual guides for how the search bar would 
 
 The search bar, placed within the modal that displays a list of the user’s sketches, has a search icon that serves as a search button, a text input area, and clear button. The color scheme of the buttons and border are dependent on the theme.
 
-![List of search results automatically changing according to the term typed into the search bar](../images/2019/rachel-lim-5.gif)
+![List of search results automatically changing according to the term typed into the search bar](images/rachel-lim-5.gif)
 
 *Live search happening as search query is being typed.*
 

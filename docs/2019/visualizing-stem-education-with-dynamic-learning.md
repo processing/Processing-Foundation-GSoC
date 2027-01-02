@@ -10,7 +10,7 @@ by Ashneel Das, Google Summer of Code 2019
 
 *This summer was the Processing Foundation’s eighth year participating in Google Summer of Code, where we work with students on open-source projects that range from software development to community outreach. Over the next few weeks, we’ll be posting articles written by some of the GSoC students, explaining their projects in detail. The series will conclude with a wrap-up post of all the work done by this year’s cohort.*
 
-![A screenshot of a black work area with white text, includes a textbox, 2 questions, and a simulation about patterns of growth](../images/2019/ashneel-das-1.png)
+![A screenshot of a black work area with white text, includes a textbox, 2 questions, and a simulation about patterns of growth](images/ashneel-das-1.png)
 
 *An example of a workbook area, from the Dynamic Learning app, which visually teaches STEM topics. This workbook includes a textbox, two questions (including multiple choice and short response), and an embedded simulation about patterns of growth.*
 
@@ -31,35 +31,35 @@ Throughout the summer, I added a variety of features that make the app suitable 
 - Supporting different account types (student, teacher, and standard/developer).
 - Creating profile pages that contain basic information about students so that teachers can manage their students more easily (pictured).
 
-![A screenshot that shows a login for a user profile, with a menu of options.](../images/2019/ashneel-das-2.png)
+![A screenshot that shows a login for a user profile, with a menu of options.](images/ashneel-das-2.png)
 
 *A user profile for a regular user*
 
-![A screenshot that shows a login for a user profile, with a menu of options.](../images/2019/ashneel-das-3.png)
+![A screenshot that shows a login for a user profile, with a menu of options.](images/ashneel-das-3.png)
 
 *A user profile for a teacher*
 
 - GitHub and Google authentication for login so that developers can make accounts more easily, and teachers can use student emails for better management.
 - Allowing for classrooms where teachers can manage a set of students and assign workbooks for them to complete (pictured).
 
-![A screenshot of white background with black text. Workbooks can be assigned to to a class. This one has one workbook.](../images/2019/ashneel-das-4.png)
+![A screenshot of white background with black text. Workbooks can be assigned to to a class. This one has one workbook.](images/ashneel-das-4.png)
 
 *A classroom from the view of a teacher, where workbooks can be assigned to a class. Currently, this class only has one workbook (“How to Weave a Basket”).*
 
 - Improving the app’s layout on phones and tablets, which are used by many students nowadays.
 - Adding support for commenting and upvoting/downvoting lessons so teachers can take in feedback (pictured).
 
-![Gray buttons on white background that allow for upvoting and downvoting.](../images/2019/ashneel-das-5.png)
+![Gray buttons on white background that allow for upvoting and downvoting.](images/ashneel-das-5.png)
 
 *The upvote/downvote system for lessons.*
 
-![A screenshot of a white background with gray text boxes that allow for comments.](../images/2019/ashneel-das-6.png)
+![A screenshot of a white background with gray text boxes that allow for comments.](images/ashneel-das-6.png)
 
 *A comment section.*
 
 - Allowing for assessments (currently, multiple choice and short response) within the workbook area, and allowing students to complete workbooks and submit them to teachers (pictured).
 
-![A screenshot of black background with white text that shows a multiple choice question template.](../images/2019/ashneel-das-7.png)
+![A screenshot of black background with white text that shows a multiple choice question template.](images/ashneel-das-7.png)
 
 *A multiple choice question from the viewpoint of a teacher (students can click answer choices to submit responses).*
 

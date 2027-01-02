@@ -28,7 +28,7 @@ When a light source illuminates an object, that object is hit with multiple rays
 - Default — lightFalloff(1,0,0)
 - Example:
 
-![Two spheres with a red light in front of a black background. The left sphere is brighter than the right sphere.](../images/2019/sanket-singh-1.png)
+![Two spheres with a red light in front of a black background. The left sphere is brighter than the right sphere.](images/sanket-singh-1.png)
 
 *The left sphere has a falloff value of (0.5,0,0) while the right sphere has default falloff value.*
 
@@ -66,7 +66,7 @@ Emissive materials are common in real life; anything that glows can be said to h
 
 - Example:
 
-![Two toruses in front of a black background.](../images/2019/sanket-singh-2.png)
+![Two toruses in front of a black background.](images/sanket-singh-2.png)
 
 *The scene is the same for both toruses. The right torus is emissive, while the left one is ambient. See how point light doesn’t affect the emissive torus. [Image Description not included in alt text: Two toruses in front of a black background. The left torus is dark gray lit up by a green light coming from its right. The right torus is bright red with no effect of the green light.]*
 
@@ -108,7 +108,7 @@ The default specular color is still white and is used whenever specular color is
 - Default — Default specular color will be white, that is (255, 255, 255)
 - Example:
 
-![Two black spheres in front of a black background.](../images/2019/sanket-singh-3.png)
+![Two black spheres in front of a black background.](images/sanket-singh-3.png)
 
 *Here, the left sphere is showing what the old behavior was, while the right sphere shows what can be achieved now, as its highlight color is different. [Image Description not included in alt text: Two black spheres in front of a black background. The scene contains a red light. The left sphere is shining with white light, whereas the right sphere is shining with a red light.]*
 
@@ -147,7 +147,7 @@ We set the defaults for the angle and concentration to be π/3 and 100, respecti
 
 - Example:
 
-![Five dark gray spheres arranged linearly in front of a black background.](../images/2019/sanket-singh-4.gif)
+![Five dark gray spheres arranged linearly in front of a black background.](images/sanket-singh-4.gif)
 
 *A rotating spotlight at the top of the scene, illuminating the spheres below. The angle of spotlight is small, so we can see a hard edge. [Image Description not included in alt text: Five dark gray spheres arranged linearly in front of a black background. There is a rotating spotlight of green color illuminating the spheres one by one.]*
 
@@ -175,7 +175,7 @@ This function will reset the lighting for the subsequent geometries. It affects 
 - Syntax — noLights()
 - Example:
 
-![Two spheres in front of the black background.](../images/2019/sanket-singh-5.gif)
+![Two spheres in front of the black background.](images/sanket-singh-5.gif)
 
 *Here, for 2 seconds, noLights() is applied to sketch, which removes the previously called red ambientLight() for the subsequently called sphere. [Image Description not included in alt text: Two spheres in front of the black background. The left sphere is red, while the right sphere oscillates between yellow and green color.]*
 
@@ -225,7 +225,7 @@ This function is very close to p5.js’s perspective(), the main difference bein
 
 - Example:
 
-![A transparent cuboid with blue borders, in front of a dark grey background.](../images/2019/sanket-singh-6.png)
+![A transparent cuboid with blue borders, in front of a dark grey background.](images/sanket-singh-6.png)
 
 *Here, as we can see via the code, this is a cube. Due to the frustum’s height being larger than its width, however, the cube appears to have larger height and thus appears as a cuboid.*
 
