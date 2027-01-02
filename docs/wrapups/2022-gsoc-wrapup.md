@@ -9,13 +9,13 @@ notes: "Some missing images."
 
 # Google Summer of Code 2022 Wrap-Up Post
 
-This summer marks Processing Foundation’s eleventh year participating in ***[Google Summer of Code](https://web.archive.org/web/20221217215147/https://summerofcode.withgoogle.com/)*! The GSoC program aims to get new contributors involved in open-source software by providing a stipend to work on a project of their choice. We received 52 proposals and eight were accepted into the GSoC program. Beyond those, we identified three projects that we are supporting directly. Keep reading to learn about the contributors, projects, and mentors. You can find the announcement post from [July 2022 here](/web/20221217215147/https://medium.com/processing-foundation/announcing-google-summer-of-code-2022-projects-and-a-few-more-77043ab4d0b4)*.*
+This summer marks Processing Foundation’s eleventh year participating in _\*\*[Google Summer of Code](https://web.archive.org/web/20221217215147/https://summerofcode.withgoogle.com/)_! The GSoC program aims to get new contributors involved in open-source software by providing a stipend to work on a project of their choice. We received 52 proposals and eight were accepted into the GSoC program. Beyond those, we identified three projects that we are supporting directly. Keep reading to learn about the contributors, projects, and mentors. You can find the announcement post from [July 2022 here](https://medium.com/processing-foundation/announcing-google-summer-of-code-2022-projects-and-a-few-more-77043ab4d0b4)_._
 
 Edited by [Saber Khan](https://web.archive.org/web/20221217215147/https://www.edsaber.info/) and [Suhyun Choi](https://web.archive.org/web/20221217215147/https://www.suhyunchoi.net/)
 
 ![A collaged picture of all 11 contributors’ headshots for this year’s GSoC. At the top of the image is a title that states “GSoC @ Processing Foundation: 2022 Contributors. Updates!” The poster has a lime green background color with logos of Processing’s softwares and foundation patterning the back of the top banner title.](images/2022/img-001.jpg)
 
-*A collaged picture of all 11 contributors’ headshots for this year’s GSoC.*
+_A collaged picture of all 11 contributors’ headshots for this year’s GSoC._
 
 ## [Malay Vasa](https://web.archive.org/web/20221217215147/https://www.malayvasa.com/) — p5.js Examples Code Improvement
 
@@ -33,15 +33,15 @@ In this project, I aimed to develop a new set of examples for the p5.js website 
 
 ![Image Pixel Array Manipulation: This example shows how to access and use the pixel color values of any image to create generative artwork. The image shows a square pixel-patterned image of yellow flowers against a blue sky background.](images/2022/img-002.jpg)
 
-*Image Pixel Array Manipulation*
+_Image Pixel Array Manipulation_
 
 ![Circular Motion: This example shows how to move an element in a circular fashion by implementing a polar coordinate system. The image depicts a circle that is white at one end and gradually decreases opacity as it reaches its own end. The white circle is aligned at the center of the image, against a black background.](images/2022/img-003.jpg)
 
-*Circular Motion*
+_Circular Motion_
 
 ![Monochromatic Color Scheme: This example shows how to implement a generative monochromatic color scheme that regenerates with a new hue every time the user clicks. The image depicts the left side of a light purple house graphic against a dark purple background.](images/2022/img-004.jpg)
 
-*Monochromatic Color Scheme*
+_Monochromatic Color Scheme_
 
 **Biography**
 
@@ -97,7 +97,7 @@ The main purpose of this was to work on refactoring of WebGL rendering pipeline 
 
 ![Two sketch images containing two spheres, with red ambientMaterial and black specularMaterial and on the other sphere red ambientMaterial and white specularMaterial with white specularLight on both sketches. The top sketch without the multiple material features shows only one material i.e. specularMaterial, and the lower sketch with the new feature added shows both ambient red and specular color on the geometry.](images/2022/img-005.jpg)
 
-*Two sketch images containing two spheres, with red ambientMaterial and black specularMaterial and on the other sphere red ambientMaterial and white specularMaterial with white specularLight on both sketches.*
+_Two sketch images containing two spheres, with red ambientMaterial and black specularMaterial and on the other sphere red ambientMaterial and white specularMaterial with white specularLight on both sketches._
 
 Shubham Kumar is a final-year undergraduate student from IIT Dhanbad. He is originally from India and loves experimenting with new technologies and learning from them. He discovered creative coding while contributing to the Processing Foundation and has enjoyed it. This is his first time participating in GSoC and he is currently exploring the world of open source. He hopes to learn a lot and enjoy this experience!
 
@@ -110,15 +110,15 @@ Mentored by Andrés Colubri
 
 ![Creative Machine Face Detection demo in Processing. The software is detecting an image of a cast of ‘Friends’ to the left, where red boxes detect their face and yellow dots mark their eyes, nose, and ends of lips.](images/2022/img-006.jpg)
 
-*Creative Machine Face Detection demo in Processing. The software is detecting an image of a cast of ‘Friends’ to the left, where red boxes detect their face and yellow dots mark their eyes, nose, and ends of lips.*
+_Creative Machine Face Detection demo in Processing. The software is detecting an image of a cast of ‘Friends’ to the left, where red boxes detect their face and yellow dots mark their eyes, nose, and ends of lips._
 
 ![Creative Machine Face Detection demo in Processing. The software is detecting an image of the ​​the world’s largest selfie taken in Bangladesh with at least 1,151 people in it. Red boxes detect their face and yellow dots mark their eyes, nose, and ends of lips.](images/2022/img-007.jpg)
 
-*Creative Machine Face Detection demo in Processing. The software is detecting an image of the ​​the world’s largest selfie taken in Bangladesh with at least 1,151 people in it.*
+_Creative Machine Face Detection demo in Processing. The software is detecting an image of the ​​the world’s largest selfie taken in Bangladesh with at least 1,151 people in it._
 
 ![This window shows a Notion document with a photo of a bicycle and a dog at the top where the software detects them. The gif scrolls down to show a tutorial on the Machine Learning library.](images/2022/img-008.jpg)
 
-*Creative Machine Website demo gif.*
+_Creative Machine Website demo gif._
 
 Creative Machine is a Machine Learning library for Processing. The library was implemented on top of [Deep Java Library (DJL)](https://web.archive.org/web/20221217215147/https://djl.ai/) and currently supports five machine learning models: object detector, image classifier, pose detector, face detector, and sentiment analyzer. The models can run predictions on an image or video in a Processing application. The [library website](https://web.archive.org/web/20221217215147/https://jjeongin.github.io/creative-machine) offers documentation of each model with example codes.
 
@@ -171,7 +171,7 @@ Processing Foundation is directly supporting the following projects submitted vi
 
 Mentored by [Ziyao Zhang (Mark)](https://web.archive.org/web/20221217215147/https://www.linkedin.com/in/ziyaointl/), past GSoC contributor
 
-- [Medium Article](/web/20221217215147/https://medium.com/@codingid6/implementing-a-2d-backend-renderer-using-skia-for-p5py-c20ae2dfdf7b)
+- [Medium Article](https://medium.com/@codingid6/implementing-a-2d-backend-renderer-using-skia-for-p5py-c20ae2dfdf7b)
 - [GitHub Work Product Report](https://web.archive.org/web/20221217215147/https://github.com/p5py/p5/blob/master/project-wrapups/summer-fellow-2022-wrapup/tushar-processing-summer-fellow-2022-product-work-report.md)
 
 **GitHub Links**
@@ -187,7 +187,7 @@ Tushar is setting up Skia as a 2D backend renderer in p5.py, the native python p
 
 The decision to use Skia as our 2D renderer turned out to be very fruitful. We have better efficiency and quality for 2D sketches. The task was huge as it involved refactoring the library to make it support different renderers and also with Skia providing support for additional APIs that were not present before in vispy backed sketches. We also have a better CI in place.
 
-I have written an in depth [article](/web/20221217215147/https://medium.com/@codingid6/implementing-a-2d-backend-renderer-using-skia-for-p5py-c20ae2dfdf7b) about the same as well.
+I have written an in depth [article](https://medium.com/@codingid6/implementing-a-2d-backend-renderer-using-skia-for-p5py-c20ae2dfdf7b) about the same as well.
 
 Skia is very powerful and currently we are looking to support all the missing APIs that were not present in p5.py earlier. Along with it, we need the community to try our new renderer and report bugs. There are many other good first issues labeled on the repository that new contributors can start with.
 
@@ -195,7 +195,7 @@ The whole journey to getting selected as a fellow in Processing has been a rolle
 
 ![On the left is a sketch rendered using Skia and on the right is a sketch rendered using vispy with the same settings. There are significant improvements in both efficiency and quality of the sketches. The left sketch loads the image of colorful circles bouncing up and down on the screen. The right sketch shows the same colorful circles loading at a much slower speed, where the circles don’t end up reaching the bottom.](images/2022/img-009.jpg)
 
-*On the left is a sketch rendered using Skia and on the right is a sketch rendered using vispy with the same settings. There are significant improvements in both efficiency and quality of the sketches. The left sketch loads the image of colorful circles bouncing up and down on the screen.*
+_On the left is a sketch rendered using Skia and on the right is a sketch rendered using vispy with the same settings. There are significant improvements in both efficiency and quality of the sketches. The left sketch loads the image of colorful circles bouncing up and down on the screen._
 
 Tushar is a pre-final year student from the KIET Group of Institutions, India, majoring in Computer Science. He has an avid passion for software development and started his open-source journey with Processing a few years back. He loves Python and making hacks that help him automate the boring stuff. Fun-Fact: You can find him enjoying free coffees at Hackathons or gazing at computer simulations.
 
@@ -208,13 +208,13 @@ Mentored by [Tristan Bunn](https://web.archive.org/web/20221217215147/https://ta
 
 [Zelle](https://web.archive.org/web/20221217215147/https://www.linkedin.com/in/denzelle/)
 
- is teaching an introductory course (Intro to Programming for Interactive Projects) that has always revolved around the use of Processing’s Python mode, but updating it to use py5 in the Thonny IDE. In the process of adapting the course to these standards, she has also been producing documentation to contribute to the [http://py5.ixora.io/](https://web.archive.org/web/20221217215147/http://py5.ixora.io/) site, allowing anyone to follow basic tutorials around visual output in coding, interactivity in py5, and more!
+is teaching an introductory course (Intro to Programming for Interactive Projects) that has always revolved around the use of Processing’s Python mode, but updating it to use py5 in the Thonny IDE. In the process of adapting the course to these standards, she has also been producing documentation to contribute to the [http://py5.ixora.io/](https://web.archive.org/web/20221217215147/http://py5.ixora.io/) site, allowing anyone to follow basic tutorials around visual output in coding, interactivity in py5, and more!
 
 This project was not just to adapt, write, and rewrite some documentation, but to utilize it in teaching and to see what organically developed in the work of her students. In this way py5 has been an enormous success, and the 100-level students using it to learn visual coding have responded incredibly well. The most wonderful part about contributing to open source projects like this is seeing your contributions make some kind of impact, and the response even from within the small py5 community has been very heartening. Thanks to frequent communication and support from both of her mentors, everything has gone smoothly and Zelle is hoping to continue contributing tutorials and snippets of interesting code to the py5 documentation site even after GSoC 2022 has wrapped up.
 
 ![An animated recording of a computer screen. In the background you can see code written with py5, filled with code comments. In the foreground, a separate window contains a rudimentary digital painting program with a color palette and drawing area. A mouse cursor paints a few blue lines of different widths and then draws some purple stars before the recording ends.](images/2022/img-010.jpg)
 
-*The py5 tutorial for Mouse and Keyboard Interaction walks you through producing a simple drawing app.*
+_The py5 tutorial for Mouse and Keyboard Interaction walks you through producing a simple drawing app._
 
 Residing in Wellington, New Zealand, [Zelle](https://web.archive.org/web/20221217215147/https://twitter.com/tenderhooves) (pronounced like the first syllable of Zelda) is a developer, anarchist, foodie, gamer, bleeding-heart nature lover, metalhead, and stuffed animal collector. She’s clearly lost, but having fun. When she’s not tutoring (and studying) at [Massey University](https://web.archive.org/web/20221217215147/http://massey.ac.nz/), she is enmeshed in virtual worlds, staring at the ceiling trying to figure out how to bugfix real life, or feeding her Neopets that are older than most of her students.
 
@@ -234,10 +234,10 @@ Because we can access the technology and working knowledge of the open source pr
 
 ![Left Image: Shows the Debugger options with Variable Inspector (Fixed with PR #710 and PR #711). This option can be found at the top of the software’s screen under “Sketch”. Right Image: Working Emulator after the necessary package installations with ‘Run In Emulator’ option (Fixed with PR #706 and PR #709).](images/2022/img-011.jpg)
 
-*Left Image: Shows the Debugger options with Variable Inspector (Fixed with PR #710 and PR #711). Right Image: Working Emulator after the necessary package installations with ‘Run In Emulator’ option (Fixed with PR #706 and PR #709).*
+_Left Image: Shows the Debugger options with Variable Inspector (Fixed with PR #710 and PR #711). Right Image: Working Emulator after the necessary package installations with ‘Run In Emulator’ option (Fixed with PR #706 and PR #709)._
 
 Rupesh holds a degree in Computer Science and Engineering. He has been actively contributing to Processing for Android. Some of his previous work involves AndroidX Migration of core library and incorporation of AAB(Android App Bundle) support to Android Mode. Rupesh holds a degree in Computer Science and Engineering. He has been actively contributing to Processing for Android. Some of his previous work involves AndroidX Migration of core library and incorporation of AAB(Android App Bundle) support to Android Mode.
 
 ---
 
-*Originally published on [Medium](https://medium.com/@ProcessingOrg/google-summer-of-code-2022-wrap-up-post-cb64caa840f0). Archived 2026-03-09.*
+_Originally published on [Medium](https://medium.com/@ProcessingOrg/google-summer-of-code-2022-wrap-up-post-cb64caa840f0). Archived 2026-03-09._
