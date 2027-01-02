@@ -10,15 +10,15 @@ archived: "2026-03-09"
 
 ![A group image of our Google Summer of Code contributors Aryan Koundal, Ayush Shankar, Dewansh Thakur, Gaurav Puniya, Justin Wong, Kathryn Lichlyter, Munus Shih, and Will Rabalais. The flier reads, “Google Summer of Code” in summer-y colors at the top with “Processing Foundation” in sky blue at the bottom. There is a purple text box with the word “updates” underneath the Google Summer of Code title. The background is decorated with a curved rainbow, as well as the Processing Foundation and Google](images/2023/img-001.jpg)
 
-*A graphic of all 8 contributors’ headshots for this year’s GSoC.*
+_A graphic of all 8 contributors’ headshots for this year’s GSoC._
 
-This summer, the Processing Foundation celebrates its twelfth year of participation in Google Summer of Code (GSoC)! The primary goal of the GSoC program is to engage fresh talent in the realm of open-source software development. Out of a pool of 91 submissions, 8 outstanding proposals have been chosen in the GSoC program. Continue reading to discover more about the dedicated contributors, compelling projects, and the mentors involved. For additional details, check out the ***[official announcement post from June 2023](/web/20240812042327/https://medium.com/@ProcessingOrg/announcing-google-summer-of-code-2023-projects-75080c1554aa)*.*
+This summer, the Processing Foundation celebrates its twelfth year of participation in Google Summer of Code (GSoC)! The primary goal of the GSoC program is to engage fresh talent in the realm of open-source software development. Out of a pool of 91 submissions, 8 outstanding proposals have been chosen in the GSoC program. Continue reading to discover more about the dedicated contributors, compelling projects, and the mentors involved. For additional details, check out the **_[official announcement post from June 2023](https://processingfoundation.org/blog/announcing-google-summer-of-code-2023-projects/)_**.
 
 Edited by Suhyun Choi and Raphaël de Courville
 
 ## [Justin Wong](https://web.archive.org/web/20240812042327/https://wonger.dev/)— Supporting shader-based filters in p5.js
 
-Mentored by **[Adam Ferriss](https://web.archive.org/web/20240812042327/https://amf.fyi/)**, **[Austin Slominski](https://web.archive.org/web/20240812042327/https://www.instagram.com/aceslowman/)**, and **[So Sun Park](https://web.archive.org/web/20240812042327/https://www.instagram.com/sosunnyproject/)**
+Mentored by **[Adam Ferriss](https://amf.fyi/)**, **[Austin Slominski](https://www.instagram.com/aceslowman/)**, and **[So Sun Park](https://www.instagram.com/sosunnyproject)**
 
 **Current Status:** Complete
 
@@ -36,11 +36,11 @@ There were some secondary accomplishments as well. There’s a new function crea
 
 ![3 versions of a video clip; the original runs smoothly, along with a blurred version, but another blur filter is choppy. The image is of a bunny picking up an apple that was once a butterfly in a grassy field.](images/2023/img-002.jpg)
 
-*A comparison of blur filters, before and after.*
+_A comparison of blur filters, before and after._
 
 ![2 panes of text with an image centered beneath. The left side is code that’s twice as long as the right side. The image at the bottom is an image of a man on the moon in blue.](images/2023/img-003.jpg)
 
-*A comparison of 2D shader code, before and after.*
+_A comparison of 2D shader code, before and after._
 
 **Biography**
 
@@ -50,9 +50,9 @@ Justin Wong is a programmer from Central Florida. He thinks a lot about designin
 
 - [Work Product Report](https://web.archive.org/web/20240812042327/https://wonger.dev/posts/p5js-shader-filters)
 
-## [Will Rabalais](https://web.archive.org/web/20240812042327/https://www.linkedin.com/in/will-rabalais-28b005216/)— Friendlier Error Messages for Processing
+## [Will Rabalais](https://www.linkedin.com/in/will-rabalais-28b005216/)— Friendlier Error Messages for Processing
 
-Mentored by **[Sam Pottinger](https://web.archive.org/web/20240812042327/https://gleap.org/)** and **[Raphaël de Courville](https://web.archive.org/web/20240812042327/https://twitter.com/sableraph)**
+Mentored by **[Sam Pottinger](https://web.archive.org/web/20240812042327/https://gleap.org/)** and **[Raphaël de Courville](https://x.com/sableRaph)**
 
 **Current Status:** Completed
 
@@ -62,18 +62,18 @@ They simplified the error messages by breaking them down into digestible compone
 
 ![Processing IDE window with ‘int=4;’ typed in and a red error bar at the bottom showing a short error message with a line number of the error. A more information button is on the right of the error message and has a logo that is a translucent circle with an i in the center](images/2023/img-004.jpg)
 
-*Code Generating an Error*
+_Code Generating an Error_
 
 ![A popup window with the title ‘Error Details’ that has a blue border and a white background. The window contains text that says ‘Processing says:’ at the top and the error message from the first image below it. Below that it has three headers: hint, suggestion, example and example that explain the error message in detail. The error message includes hyperlinks to Processing Reference documentation and at the very bottom of the message there is a link to an example of the error being resolved.](images/2023/img-005.jpg)
 
-*Popup window which appears once the more information button is clicked*
+_Popup window which appears once the more information button is clicked_
 
 Will Rabalais is a sophomore studying computer science and mathematics at the University of Maryland at College Park. Will has experience with technical writing, Java development, and object oriented programming. His interest in Processing stems from its emphasis on accessibility to beginners and the creativity it facilitates. He enjoys watching movies, reading, and traveling and has lived in four different countries but calls Amsterdam home.
 
-- [Work Product Report](https://web.archive.org/web/20240812042327/https://github.com/processing/processing4/pull/771#issuecomment-1695917774)
+- [Work Product Report](https://github.com/processing/processing-gsoc-archive/blob/main/project_wrapups/will_rabalais_gsoc_2023.md)
 - Github Repository: [Processing](https://web.archive.org/web/20240812042327/https://github.com/processing/processing4/tree/main)
 - Additional Resources: [Full pull request](https://web.archive.org/web/20240812042327/https://github.com/processing/processing4/pull/771)
-- Social media: [Linkedin](https://web.archive.org/web/20240812042327/https://www.linkedin.com/in/will-rabalais-28b005216/)
+- Social media: [Linkedin](https://www.linkedin.com/in/will-rabalais-28b005216/)
 
 ## [Kathryn Lichlyter](https://web.archive.org/web/20240812042327/https://www.linkedin.com/in/kathryn-lichlyter-664751189/) — Updating p5js.org Site Documentation and Accessibility
 
@@ -81,7 +81,7 @@ Mentored by **[Caleb Foss](https://web.archive.org/web/20240812042327/https://gi
 
 **Current Status:** Some PRs pending merges.
 
-This summer, Kathryn assisted the Processing Foundation with the navigational and visual accessibility of their [p5.js documentation site](https://web.archive.org/web/20240812042327/https://p5js.org/) by conducting an accessibility audit to gauge the current deficits of the platform, prioritizing what changes and/or additions need to be made to improve accessibility, inclusion, and usability, and seeing those changes through by re-coding and/or re-designing the appropriate aspects of the site. They also contributed a new [learn guide](https://web.archive.org/web/20240812042327/https://p5js.org/learn/) for their ARIA labeling functions to assist with screen reader accessibility.
+This summer, Kathryn assisted the Processing Foundation with the navigational and visual accessibility of their [p5.js documentation site](https://web.archive.org/web/20240812042327/https://p5js.org/) by conducting an accessibility audit to gauge the current deficits of the platform, prioritizing what changes and/or additions need to be made to improve accessibility, inclusion, and usability, and seeing those changes through by re-coding and/or re-designing the appropriate aspects of the site. They also contributed a new [learn guide](https://p5js.org/tutorials/writing-accessible-canvas-descriptions/) for their ARIA labeling functions to assist with screen reader accessibility.
 
 They completed the accessibility audit, which focused on addressing the visual (img 1 example), navigational (img 2 example), and accessibility issues on the p5.js documentation site.
 
@@ -99,30 +99,30 @@ At this moment, this tutorial is still going through the process of revision, fr
 
 ![Two annotated screenshots from the website noting the poor color contrast and styling consistency among secondary buttons.](images/2023/img-006.jpg)
 
-*Annotated screenshots of p5js.org’s inconsistent secondary button design.*
+_Annotated screenshots of p5js.org’s inconsistent secondary button design._
 
 ![Annotated screenshot of the website, noting the tabbing sequence of a reference page using connected and numbered nodes.](images/2023/img-007.jpg)
 
-*Annotated screenshot of the tabbing sequence on a p5.js reference page.*
+_Annotated screenshot of the tabbing sequence on a p5.js reference page._
 
 **Links:**
 
-- [Work Product Report](https://web.archive.org/web/20240812042327/https://github.com/processing/p5.js/blob/main/contributor_docs/project_wrapups/lichlyter_gsoc_2023.md)
-- [Github Repository](https://web.archive.org/web/20240812042327/https://github.com/katlich112358/p5.js-website-gsoc-2023-v2)
+- [Work Product Report](https://github.com/processing/p5.js/blob/main/contributor_docs/project_wrapups/lichlyter_gsoc_2023.md)
+- [Github Repository](https://github.com/katlich112358/p5.js-website-gsoc-2023-v2)
 - **Social media:** [LinkedIn](https://web.archive.org/web/20240812042327/https://www.linkedin.com/in/kathryn-lichlyter-664751189/)
 
-## [Ayush Shankar](https://web.archive.org/web/20240812042327/https://www.linkedin.com/in/ayush23dash/)— Friendly Error System and Documentation
+## [Ayush Shankar](https://www.linkedin.com/in/ayush23dash/)— Friendly Error System and Documentation
 
-Mentored by **[Alice (Alm) Chung](https://web.archive.org/web/20240812042327/https://almchung.github.io/)** and **[Nick Briz](https://web.archive.org/web/20240812042327/http://nickbriz.com/)**
+Mentored by **[Alice (Alm) Chung](https://web.archive.org/web/20240812042327/https://almchung.github.io/)** and **[Nick Briz](http://nickbriz.com/)** \
 **Current Status:** One PR pending to be merged
 
 Ayush’s initial proposal revolved around Decoupling Friendly Error System from p5.js which would have involved the following:
 
--   Create and initialize a new npm package by following the steps here.
--   Imitate already existing FES into our new package for all of the given below situations:
--   The browser throws an error.
--   The user code calls a function from the p5.js API.
--   Other custom cases where the user would benefit from a help message.
+- Create and initialize a new npm package by following the steps here.
+- Imitate already existing FES into our new package for all of the given below situations:
+- The browser throws an error.
+- The user code calls a function from the p5.js API.
+- Other custom cases where the user would benefit from a help message.
 
 However, as the coding period progressed, Alm, Nick, and Ayush decided to change priorities from this path.
 
@@ -138,51 +138,63 @@ One of his major topics of research was manually digging into each of the files 
 
 ## **Links of FES Functions to where they are being used in p5.js**
 
-File Name : validate_params.js**
+**i. File Name : validate_params.js**
 
-Function Name : ValidationError() Files Used in : test_reference.html | test.html | chai_helpers.js | describe.js | outputs.js | creating_reading.js | p5.Color.js | 2d_primitives.js | attributes.js | curves.js | environment.js | error_helpers.js | transform.js | vertex.js | downloading.js | pixels.js | files.js | saveTable.js | trigonometry.js | attributes.js | 3d_primitives.js | interaction.js | normal.js
+**Function Name :** `ValidationError()` \
+**Files Used in :** test_reference.html | test.html | chai_helpers.js | describe.js | outputs.js | creating_reading.js | p5.Color.js | 2d_primitives.js | attributes.js | curves.js | environment.js | error_helpers.js | transform.js | vertex.js | downloading.js | pixels.js | files.js | saveTable.js | trigonometry.js | attributes.js | 3d_primitives.js | interaction.js | normal.js
 
-Function Name : _clearValidateParamsCache()
+**Function Name :** `\_clearValidateParamsCache()` \
+**Files Used in :** error_helpers.js
 
-Files Used in : error_helpers.js
+**Function Name :** `\_getValidateParamsArgTree()` \
+**Files Used in :** error_helpers.js
 
-Function Name : _getValidateParamsArgTree() Files Used in : error_helpers.js
+**Function Name :** `\_validateParameters()`\
+**Files Used in :** describe.js | outputs.js | creating_reading.js | setting.js | environment.js | rendering.js | transform.js | 2d_primitives.js | attributes.js | curves.js | vertex.js | p5.TypedDict.js | dom.js | acceleration.js | keyboard.js | image.js |loading_displaying.js | p5.image.js | pixels.js | files.js | calculation.js | random.js | trigonometry.js | attributes.js | string_functions.js | 3d_primitives.js | interaction.js | light.js |loading.js | material.js | p5.Camera.js | p5.FrameBuffer.js | error_helpers.js |
 
-Function Name : _validateParameters() Files Used in : describe.js | outputs.js | creating_reading.js | setting.js | environment.js | rendering.js | transform.js | 2d_primitives.js | attributes.js | curves.js | vertex.js | p5.TypedDict.js | dom.js | acceleration.js | keyboard.js | image.js |loading_displaying.js | p5.image.js | pixels.js | files.js | calculation.js | random.js | trigonometry.js | attributes.js | string_functions.js | 3d_primitives.js | interaction.js | light.js |loading.js | material.js | p5.Camera.js | p5.FrameBuffer.js | error_helpers.js |
+\
+**ii. File Name : stacktrace.js**
 
-**File Name : stacktrace.js**
+**Function Name :** `getErrorStackParser()` \
+**Files Used in** : validate_params.js(FES) | fes_core.js(FES)
 
-Function Name : getErrorStackParser() Files Used in : validate_params.js(FES) | fes_core.js(FES)
+\
+**iii. File Name : file_errors.js**
 
-**File Name : file_errors.js**
+**Function Name :** `\_friendlyFileLoadError()` \
+**Files Used in :** fes_core.js(FES) | loading_displaying.js | files.js | loading.js | downloading.js | loadBytes.js | loadImage.js | loadJSON.js | loadModel.js | loadShader.js | loadStrings.js | loadTable.js | loadXML.js | saveTable.js | loadFont.js |
 
-Function Name : _friendlyFileLoadError() Files Used in : fes_core.js(FES) | loading_displaying.js | files.js | loading.js | downloading.js | loadBytes.js | loadImage.js | loadJSON.js | loadModel.js | loadShader.js | loadStrings.js | loadTable.js | loadXML.js | saveTable.js | loadFont.js |
+\
+**iv. File Name : fes_core.js**
 
-**File Name : fes_core.js**
+**Function Name :** `\_friendlyError()` \
+**Files Used in :** main.js | file_errors.js(FES) | sketch_reader.js(FES) | validate_params.js(FES) | vertex.js | p5.Vector.js | loading.js | p5.Matrix.js | p5.RendererGL.js | p5.Shader.js | error_helpers.js |
 
-Function Name : _friendlyError() Files Used in : main.js | file_errors.js(FES) | sketch_reader.js(FES) | validate_params.js(FES) | vertex.js | p5.Vector.js | loading.js | p5.Matrix.js | p5.RendererGL.js | p5.Shader.js | error_helpers.js |
+**Function Name :** `\_friendlyAutoPlayError()` \
+**Files Used in :** dom.js
 
-Function Name : _friendlyAutoPlayError() Files Used in : dom.js
+**Function Name :** `checkForUserDefinedFunctions()` \
+**Files Used in :** main.js
 
-Function Name : checkForUserDefinedFunctions() Files Used in : main.js
+**Function Name :**`fesErrorMonitor()` \
+**Files Used in :** browser_errors.js | validate_params.js(FES) | error_helpers.js
 
-Function Name : fesErrorMonitor() Files Used in : browser_errors.js | validate_params.js(FES) | error_helpers.js
-
-Function Name : helpForMisusedAtTopLevelCode() Files Used in : error_helpers.js
+**Function Name :** `helpForMisusedAtTopLevelCode()` \
+**Files Used in :** error_helpers.js
 
 ![](images/2023/img-008.jpg)
 
-*Flowchart to understand the usages of FES functions*
+_Flowchart to understand the usages of FES functions_
 
-Ayush Shankar is a 2022 graduate working as a Software Engineer in [GroundTruth](https://web.archive.org/web/20240812042327/https://www.groundtruth.com/) ([Weatherbug](https://web.archive.org/web/20240812042327/https://www.weatherbug.com/)). He has been an avid contributor to Open Source Software throughout the years, in various Open Source organizations. His technical skill set includes : JavaScript, ReactJs, NodeJs, MongoDb, Git/Github, and C#. He has interned at various startups during college and has also contributed to open source organizations like Gnome and [AnitaB.or](https://web.archive.org/web/20240812042327/https://anitab.org/)g. He has had an interesting open source journey which initially started from participating in various hackathons and also building personal projects. Programs like HacktoberFest motivated him to get started with open source software. He has also created a few personal projects that are open to all for contributions. Apart from open source, one of his major areas of interest are hackathons. He has participated in many of them and also has won a few of them. On the sidelines, he also writes blogs on [medium](/web/20240812042327/https://medium.com/@ayush23dash), where he has mentioned some amazing hackathon stories as well as his Google Summer of Code Story!
+Ayush Shankar is a 2022 graduate working as a Software Engineer in [GroundTruth](https://web.archive.org/web/20240812042327/https://www.groundtruth.com/) ([Weatherbug](https://web.archive.org/web/20240812042327/https://www.weatherbug.com/)). He has been an avid contributor to Open Source Software throughout the years, in various Open Source organizations. His technical skill set includes : JavaScript, ReactJs, NodeJs, MongoDb, Git/Github, and C#. He has interned at various startups during college and has also contributed to open source organizations like Gnome and [AnitaB.or](https://web.archive.org/web/20240812042327/https://anitab.org/)g. He has had an interesting open source journey which initially started from participating in various hackathons and also building personal projects. Programs like HacktoberFest motivated him to get started with open source software. He has also created a few personal projects that are open to all for contributions. Apart from open source, one of his major areas of interest are hackathons. He has participated in many of them and also has won a few of them. On the sidelines, he also writes blogs on [medium](https://medium.com/@ayush23dash), where he has mentioned some amazing hackathon stories as well as his Google Summer of Code Story!
 
-- [Work Product Report](https://web.archive.org/web/20240812042327/https://github.com/processing/p5.js/blob/main/contributor_docs/project_wrapups/ayush23dash_gsoc_2023.md)
+- [Work Product Report](https://github.com/processing/p5.js/blob/main/contributor_docs/project_wrapups/ayush23dash_gsoc_2023.md)
 - **Github Repository:** [p5.js](https://web.archive.org/web/20240812042327/https://github.com/processing/p5.js/tree/main)
-- **Social media:** [LinkedIn](https://web.archive.org/web/20240812042327/https://www.linkedin.com/in/ayush23dash/)
+- **Social media:** [LinkedIn](https://www.linkedin.com/in/ayush23dash/)
 
-## [Gaurav Puniya](https://web.archive.org/web/20240812042327/https://www.linkedin.com/in/gpuniya/) — Adding AR Image Markers and Migrating VR Library
+## [Gaurav Puniya](https://www.linkedin.com/in/gpuniya/) — Adding AR Image Markers and Migrating VR Library
 
-Mentored by **[Aditya Rana](https://web.archive.org/web/20240812042327/https://www.instagram.com/adityarana814/)** and **Andrés Colubri**
+Mentored by **[Aditya Rana](https://www.instagram.com/adityarana814/)** and **Andrés Colubri**
 
 **Current Status:** Finishing this project as part of an extended timeline which ends in November 2022.
 
@@ -202,15 +214,15 @@ The new path to migrate the VR-library would be:
 
 Due to the sudden spike in the project’s complexity and JNI being a new concept for Gaurav, they decided to add the AR Markers functionality first, while Gaurav explored more about JNI as a secondary task.
 
-For the ARMarkers, [a new discussion](https://web.archive.org/web/20240812042327/https://github.com/processing/processing-android/discussions/743) was opened. Weekly progress reports can be found [here](/web/20240812042327/https://medium.com/@gauravpny/processing-android-weekly-reports-86f2abcfdd38).
+For the ARMarkers, [a new discussion](https://github.com/processing/processing-android/discussions/743) was opened. Weekly progress reports can be found [here](https://web.archive.org/web/20240812042327/https://medium.com/@gauravpny/processing-android-weekly-reports-86f2abcfdd38).
 
 ![An image of a phone showing a virtual frame around an image which is displayed on a laptop’s screen.](images/2023/img-009.jpg)
 
-*An example of an Augmented Image*
+_An example of an Augmented Image_
 
 ![An image of a phone showing a virtual sphere in-front of an image which is displayed on a monitor’s screen.](images/2023/img-010.jpg)
 
-*An example of an augmented Image*
+_An example of an augmented Image_
 
 **Biography**
 
@@ -224,14 +236,14 @@ Gaurav Puniya is a final-year undergraduate student at NSUT, Delhi. He has prior
 
 **Links:**
 
-- [Work Product Report](https://web.archive.org/web/20240812042327/https://github.com/p4puniya/processing-gsoc/blob/main/project_wrapups/gaurav_puniya_gsoc_2023.md)
-- **Github Repository:** [image-markers-and-migrating-vr](https://web.archive.org/web/20240812042327/https://github.com/p4puniya/image-markers-and-migrating-vr)
-- [Additional Resources](/web/20240812042327/https://medium.com/@gauravpny)
-- **Social media:**[Linkedin](https://web.archive.org/web/20240812042327/https://www.linkedin.com/in/gpuniya/)
+- [Work Product Report](https://github.com/p4puniya/processing-gsoc/blob/main/project_wrapups/gaurav_puniya_gsoc_2023.md)
+- **Github Repository:** [image-markers-and-migrating-vr](https://github.com/p4puniya/image-markers-and-migrating-vr)
+- [Additional Resources](https://medium.com/@gauravpny)
+- **Social media:**[Linkedin](https://www.linkedin.com/in/gpuniya/)
 
-## Dewansh Thakur — Mobile/Responsive Design Implementation of p5.js Web Editor.
+## [Dewansh Thakur](https://www.linkedin.com/in/dewanshthakur/) — Mobile/Responsive Design Implementation of p5.js Web Editor.
 
-Mentored by ***[Linda Paiste](https://web.archive.org/web/20240812042327/https://www.lindapaiste.com/)* and ***[Shuju Lin](https://web.archive.org/web/20240812042327/https://www.linkedin.com/in/linshujuuu/)
+Mentored by **[Linda Paiste](https://web.archive.org/web/20240812042327/https://www.lindapaiste.com/)** and **[Shuju Lin](https://web.archive.org/web/20240812042327/https://www.linkedin.com/in/linshujuuu/)**
 
 **Current Status:** Core functionalities completed, mobile editor completely works
 
@@ -273,30 +285,30 @@ This project has been a valuable learning experience, providing insights into op
 
 ![A gif that shows the code editor and the preview](images/2023/img-011.jpg)
 
-*Editor and the preview*
+_Editor and the preview_
 
 ![An image (gif) of the file drawer](images/2023/img-012.jpg)
 
-*File drawer*
+_File drawer_
 
 ![An image (gif) that shows the language menu](images/2023/img-013.jpg)
 
-*Language menu*
+_Language menu_
 
 ![An image (gif) that shows the file drawer menu](images/2023/img-014.jpg)
 
-*My stuff page*
+_My stuff page_
 
 Dewansh Thakur is a creative web developer and designer. He is currently a third-year undergraduate student at Bhilai Institute of Technology Durg, pursuing Information Technology as his major. Dewansh Thakur’s an active contributor to open source technologies and is also interested in all kinds of stuff related to tech and art.
 
 - [Work Product Report](https://web.archive.org/web/20240812042327/https://blog.dewansh.space/blog/google-summer-of-code-wrap-up)
 - [Github Repository](https://web.archive.org/web/20240812042327/https://github.com/processing/p5.js-web-editor)
 - **Social media:**
-[Twitter](https://web.archive.org/web/20240812042327/https://twitter.com/ThakurDewansh), [LinkedIn](https://web.archive.org/web/20240812042327/https://www.linkedin.com/in/dewanshthakur/), [Github](https://web.archive.org/web/20240812042327/https://github.com/dewanshDT), [Website](https://web.archive.org/web/20240812042327/https://dewansh.space/)
+  [Twitter](https://twitter.com/ThakurDewansh), [LinkedIn](https://www.linkedin.com/in/dewanshthakur/), [Github](https://web.archive.org/web/20240812042327/https://github.com/dewanshDT), [Website](https://dewansh.space/)
 
-## [Aryan Koundal](https://web.archive.org/web/20240812042327/https://www.linkedin.com/in/aryankoundal/)— Improving p5.js WebGL/3D functionality
+## [Aryan Koundal](https://www.linkedin.com/in/aryankoundal/)— Improving p5.js WebGL/3D functionality
 
-Mentored by **[Dave Pagurek](https://web.archive.org/web/20240812042327/https://twitter.com/davepvm)** and **[Tanvi Kumar](https://web.archive.org/web/20240812042327/https://www.linkedin.com/in/TanviKumar/)**
+Mentored by **[Dave Pagurek](https://x.com/davepvm)** and **[Tanvi Kumar](https://web.archive.org/web/20240812042327/https://www.linkedin.com/in/TanviKumar/)**
 
 **Current Status:** On-going (Large Project)
 
@@ -317,21 +329,21 @@ There is no plan to make any extensions. Aryan and his mentors feel that the wor
 
 ![On the right hand side there is a scenery of a pond and a mountain and on the left hand side there is a blurred version of the photo from the right.](images/2023/img-015.jpg)
 
-*A diptych showing before (on right hand side) and after (on left hand side) images.*
+_A diptych showing before (on right hand side) and after (on left hand side) images._
 
 ![A screenshot of the p5.js sketch with the sketch code on the left side and output on the right side.](images/2023/img-016.jpg)
 
-*Screenshot of the sketch made using the build for a sub-feature of the Image-Based Lighting Project.*
+_Screenshot of the sketch made using the build for a sub-feature of the Image-Based Lighting Project._
 
 Aryan Koundal is currently a final-year student at NIT Hamirpur, where he is pursuing a bachelor’s degree in technology in Computer Science and Engineering. He is proficient in Data Structures and Algorithms in C++. He is currently working as a remote developer for the p5.js library through Google Summer of Code 2023. He belongs to Dharamshala Himachal Pradesh, a city known for being home to the world’s highest cricket stadium.
 
-- [Work Product Report](https://web.archive.org/web/20240812042327/https://github.com/processing/p5.js/pull/6442)
+- [Work Product Report](https://github.com/processing/p5.js/pull/6442)
 - **Github Repository:** [https://github.com/AryanKoundal/p5.js](https://web.archive.org/web/20240812042327/https://github.com/AryanKoundal/p5.js)
-- **Social media:** [LinkedIn](https://web.archive.org/web/20240812042327/https://www.linkedin.com/in/aryan-koundal-5b217b202/)
+- **Social media:** [LinkedIn](https://www.linkedin.com/in/aryankoundal/)
 
-## [Munus Shih](https://web.archive.org/web/20240812042327/https://www.instagram.com/munusshih/)— A Typographic Revamp for p5.js
+## [Munus Shih](https://www.instagram.com/munusshih/)— A Typographic Revamp for p5.js
 
-Mentored by **[Kevin Yeh](https://web.archive.org/web/20240812042327/https://twitter.com/spacetypeco)**, **[Aren Davey](https://web.archive.org/web/20240812042327/https://twitter.com/albeit_angular)**, and **[Kenneth Lim](https://web.archive.org/web/20240812042327/https://www.linkedin.com/in/will-rabalais-28b005216/)**
+Mentored by **[Kevin Yeh](https://x.com/spacetypeco)**, **[Aren Davey](https://x.com/albeit_angular)**, and **[Kenneth Lim](https://www.linkedin.com/in/kenneth-lim-a7921287/)**
 
 **Current Status:** Completed (But needs more work!)
 
@@ -341,16 +353,16 @@ During his time in the Google Summer of Code (GSoC) program, Munus had the oppor
 
 ![A black canvas displaying centered white text “Hello!” with adjustable font options and drawing styles. It has an input field for user text entry and a font selection dropdown. Users can draw lines, circles, or random shapes along the edges of the text. It uses a pixel processing loop detecting white areas within the text for drawing.](images/2023/img-017.jpg)
 
-*Some experiments with font visualization.*
+_Some experiments with font visualization._
 
 ![A canvas displaying stylized text patterns created with the “Kingthings_Typewriter” font that positions text elements with varying line spacing and character arrangements. It has multiple instances of text with different arrangements, including tabs and line breaks for doing quality tests for the function.](images/2023/img-018.jpg)
 
-*An intensive examination of text combinations to enhance the functionality of the textToPoint function.*
+_An intensive examination of text combinations to enhance the functionality of the textToPoint function._
 
 Munus Shih (he/him) is a Taiwanese Hakka designer, coder, organizer based in NYC, passionate about bringing more critical and diverse perspectives to teaching code. With a background in design and technology, Munus leverages contextual data and customized algorithms to explore community organizing.
 
-Thank you to our cohort of GSoC Contributors, mentors, and advisors for another amazing summer of code. We hope to keep supporting the creative code and open source community, year after year. Want to support the Processing Foundation in this work? [Donate here](https://web.archive.org/web/20240812042327/https://processingfoundation.org/donate) to support our ecosystem of open source contributions!
+Thank you to our cohort of GSoC Contributors, mentors, and advisors for another amazing summer of code. We hope to keep supporting the creative code and open source community, year after year. Want to support the Processing Foundation in this work? [Donate here](https://www.processingfoundation.org/support/donate/) to support our ecosystem of open source contributions!
 
 ---
 
-*Originally published on [Medium](https://medium.com/@ProcessingOrg/google-summer-of-code-2023-wrap-ups-961f73edcd1b). Archived 2026-03-09.*
+_Originally published on [Medium](https://medium.com/@ProcessingOrg/google-summer-of-code-2023-wrap-ups-961f73edcd1b). Archived 2026-03-09._
