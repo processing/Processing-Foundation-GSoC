@@ -12,13 +12,13 @@ This summer was the Processing Foundation’s eighth year participating in Googl
 
 ## Rachel Lim
 
-### [Search Bar for Sketches in the p5.js Web Editor](https://web.archive.org/web/20251011135613/https://medium.com/processing-foundation/search-bar-for-sketches-in-the-p5-js-web-editor-e6e9cda3909d)
+### [Search Bar for Sketches in the p5.js Web Editor](2019/search-bar-for-sketches-in-the-p5-js-web-editor.md)
 
 mentored by Cassie Tarakajian
 
 This project provided more convenience for organizing and retrieving sketches within an individual account through a search bar and a collections tab. Inspired by my classmates (and myself!), who love to keep the playful titles but have extreme difficulty finding anything because we’re unwilling to change them.
 
-[Click here for Rachel’s article on her project](https://web.archive.org/web/20251011135613/https://medium.com/processing-foundation/search-bar-for-sketches-in-the-p5-js-web-editor-e6e9cda3909d)
+[Click here for Rachel’s article on her project](2019/search-bar-for-sketches-in-the-p5-js-web-editor.md)
 
 [Click here for Work Product Report](https://web.archive.org/web/20251011135613/https://github.com/raclim/p5.js/blob/rachellim/developer_docs/project_wrapups/rachellim_gsoc_2019.md)
 
@@ -26,13 +26,13 @@ This project provided more convenience for organizing and retrieving sketches wi
 
 ## Sanket Singh
 
-### [Advancing p5.js’s WebGL mode](https://web.archive.org/web/20251011135613/https://medium.com/processing-foundation/advancing-p5-jss-webgl-mode-8b987ddfd4bf)
+### [Advancing p5.js’s WebGL mode](2019/advancing-p5-jss-webgl-mode.md)
 
 mentored by Adam Ferriss
 
 WebGL is a web version on OpenGL, i.e a 3D engine. It allows you to make 3D materials in the browser, using JavaScript. It is rendered using the GPU and thus is more performant than regular canvas, so it is also used for 2D games. This project aims to implement some new functionalities for p5.js using WebGL, to expand the current functionality related to lighting, to introduce younger artists to the fabulous world of Computer Graphics.
 
-[Click here for Sanket Singh’s article about his project](https://web.archive.org/web/20251011135613/https://medium.com/processing-foundation/advancing-p5-jss-webgl-mode-8b987ddfd4bf)
+[Click here for Sanket Singh’s article about his project](2019/advancing-p5-jss-webgl-mode.md)
 
 Click the links below for Github:
 
@@ -46,13 +46,13 @@ Click the links below for Github:
 
 ## Jiwon Shin
 
-### [Updating and Improving p5.Serial](https://web.archive.org/web/20251011135613/https://medium.com/processing-foundation/updating-and-improving-p5-serial-9e38f70946ba)
+### [Updating and Improving p5.Serial](2019/updating-and-improving-p5-serial.md)
 
 mentored by Shawn Van Every
 
 Originally developed by Shawn Van Every, p5.serial is a commonly used library to connect serial devices to p5.js sketches. Despite its wide use, it has not been actively maintained since 2017. Jiwon updated and made improvements to the functionality of the p5.serial library. [p5.serialport](https://web.archive.org/web/20251011135613/https://github.com/p5-serial/p5.serialport) is now capable of connecting multiple microcontrollers over multiple web clients and [p5.serialcontrol](https://web.archive.org/web/20251011135613/https://github.com/p5-serial/p5.serialcontrol/releases/tag/0.1.1) desktop application was re-designed and updated to match the newly developed functionalities.
 
-[Click here for Jiwon Shin’s article about her project](https://web.archive.org/web/20251011135613/https://medium.com/processing-foundation/updating-and-improving-p5-serial-9e38f70946ba)
+[Click here for Jiwon Shin’s article about her project](2019/updating-and-improving-p5-serial.md)
 
 - [p5.serialport](https://web.archive.org/web/20251011135613/https://github.com/p5-serial/p5.serialport) — A p5.js library that enables communication between your p5 sketch and Arduino (or another serial enabled device).
 - [p5.serialcontrol](https://web.archive.org/web/20251011135613/https://github.com/p5-serial/p5.serialcontrol) — GUI (Electron) application for use with p5.serialport
@@ -60,13 +60,13 @@ Originally developed by Shawn Van Every, p5.serial is a commonly used library to
 
 ## Ashneel Das
 
-### [Visualizing STEM education with Dynamic Learning](https://web.archive.org/web/20251011135613/https://medium.com/processing-foundation/visualizing-stem-education-with-dynamic-learning-4106748c6fcd)
+### [Visualizing STEM education with Dynamic Learning](2019/visualizing-stem-education-with-dynamic-learning.md)
 
 mentored by Nick McIntyre
 
 This project will improve and extend Dynamic Learning, a project created by Jithin KS as part of his 2018 Google Summer of Code project. Dynamic Learning is a platform in which teachers and programmers can collaborate with one another to create visualizations of common STEM topics. My project will improve this application by focusing on three major areas of extension: interface changes and responsiveness, integration with other software, and classroom usability improvements. I will also add a few miscellaneous improvements towards the end of the project.
 
-[Click here for Ashneel’s article about his project](https://web.archive.org/web/20251011135613/https://medium.com/processing-foundation/visualizing-stem-education-with-dynamic-learning-4106748c6fcd)
+[Click here for Ashneel’s article about his project](2019/visualizing-stem-education-with-dynamic-learning.md)
 
 - [e407a11](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/e407a11cf36da26cf57abbc849542e3e35420fef)
 - [c7f6e84](https://web.archive.org/web/20251011135613/https://github.com/JithinKS97/dynamic-learning/commit/c7f6e84d0e35fde586dd42cb44d36ea628387853)
@@ -189,7 +189,7 @@ I proposed to work on the following:
 - Improve the project structure of Core Libraries and Library Template, and work on / look into the conversion of Libraries to kotlin.
 - For any android based application, the SDK Installer/Updater/Emulator play an important role in maintaining packages and essentially rendering the output of the app. For any open source project it is essential to keep the project developer oriented and hence, re-structuring the library and library template on android standards is important.
 
-[Click here for Deeraj’s article about his project](https://web.archive.org/web/20251011135613/https://medium.com/@deerajtheepshi/google-summer-of-code-2019-final-report-59513df76c72)
+[Click here for Deeraj’s article about his project](2019/google-summer-of-code-2019-final-report.md)
 
 [Click here for Github](https://github.com/DeerajTheepshi/processing-android/)
 
