@@ -26,8 +26,8 @@ mentored by Jiwon Shin (GSOC 2019); advised by [Inwha Yeom](https://web.archive.
 
 I set out to translate parts of the p5.js website into Korean, as well as to conceive a new navigation structure that could be used for the website’s ‘Learn’ page. I translated the ‘Reference’ section of the p5.js website, standardized the wordings and format for the language JSON file, and created an entirely new website design for the p5.js website.
 
-- [Click here for an in-depth article about the project](https://medium.com/processing-foundation/summer-21-translations-coding-and-webdev-oh-my-cc1a2d6bc65f)
-- [Click here for GitHub (Translations)](https://github.com/processing/p5.js-website-legacy)
+- [Click here for an in-depth article about the project](2021/joseph-hong-summer-21-translations.md)
+- [Legacy p5.js website - GitHub (Translations)](https://github.com/processing/p5.js-website-legacy)
 - [Click here for GitHub (Prototype Website)](https://web.archive.org/web/20251011135635/https://github.com/jhongover9000/jhongover9000.github.io/tree/main/p5-testSite)
 - [Click here for prototype p5.js website homepage](https://web.archive.org/web/20251011135635/https://jhongover9000.github.io/p5-testSite/homePage.html)
 
@@ -78,7 +78,7 @@ mentored by Elgin-Skye McLaren (GSOC 2018) and Grace Kwon
 This project includes a visual narrative website titled “about Me You & Us,” a project handbook, and a GitHub repository. The visual narrative website features intimate stories about members of the Japanese diaspora in the United States. The narratives are told through interactive p5.js sketches with audio, text, and photography. With this website as an example, the project handbook will guide activists, artists, designers, and beginner coders through the conceptual and technical development of the visual narrative website.
 
 - [Click here for visual narrative website](https://niki-ito.github.io/activism-through-storytelling-with-code/)
-- [Click here for project handbook](https://niki-ito.github.io/activism-through-storytelling-with-code/handbook/index.html)
+- [Click here for project handbook](https://web.archive.org/web/20251011135635/https://niki-ito.github.io/activism-through-storytelling-with-code/handbook/index.html)
 
 ## Aditya Siddheshwar
 
