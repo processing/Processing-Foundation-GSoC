@@ -38,7 +38,7 @@ Code for the above example:
 function draw() {
 background(0);
 ambientLight(25);
-pointLight(250, 0, 0, mouseX — width / 2, mouseY — height / 2, 100);
+pointLight(250, 0, 0, mouseX - width / 2, mouseY - height / 2, 100);
 translate(-200, 0, 0);
 push();
     lightFalloff(0.5, 0, 0);
@@ -66,9 +66,9 @@ Emissive materials are common in real life; anything that glows can be said to h
 
 - Example:
 
-![Two toruses in front of a black background.](images/sanket-singh-2.png)
+![Two toruses in front of a black background. The left torus is dark gray lit up by a green light coming from its right. The right torus is bright red with no effect of the green light.](images/sanket-singh-2.png)
 
-*The scene is the same for both toruses. The right torus is emissive, while the left one is ambient. See how point light doesn’t affect the emissive torus. [Image Description not included in alt text: Two toruses in front of a black background. The left torus is dark gray lit up by a green light coming from its right. The right torus is bright red with no effect of the green light.]*
+*The scene is the same for both toruses. The right torus is emissive, while the left one is ambient. See how point light doesn’t affect the emissive torus.*
 
 Code for the above example:
 
@@ -76,7 +76,7 @@ Code for the above example:
 function draw() {
 background(0);
 ambientLight(100);
-pointLight(250, 0, 0, mouseX — width / 2, mouseY — height / 2, 100);
+pointLight(250, 0, 0, mouseX - width / 2, mouseY - height / 2, 100);
 translate(-200,0.0);
 push();
     ambientMaterial(250);
@@ -108,9 +108,9 @@ The default specular color is still white and is used whenever specular color is
 - Default — Default specular color will be white, that is (255, 255, 255)
 - Example:
 
-![Two black spheres in front of a black background.](images/sanket-singh-3.png)
+![Two black spheres in front of a black background. The scene contains a red light. The left sphere is shining with white light, whereas the right sphere is shining with a red light.](images/sanket-singh-3.png)
 
-*Here, the left sphere is showing what the old behavior was, while the right sphere shows what can be achieved now, as its highlight color is different. [Image Description not included in alt text: Two black spheres in front of a black background. The scene contains a red light. The left sphere is shining with white light, whereas the right sphere is shining with a red light.]*
+*Here, the left sphere is showing what the old behavior was, while the right sphere shows what can be achieved now, as its highlight color is different.*
 
 Code for the above example:
 
@@ -147,9 +147,9 @@ We set the defaults for the angle and concentration to be π/3 and 100, respecti
 
 - Example:
 
-![Five dark gray spheres arranged linearly in front of a black background.](images/sanket-singh-4.gif)
+![Five dark gray spheres arranged linearly in front of a black background. There is a rotating spotlight of green color illuminating the spheres one by one.](images/sanket-singh-4.gif)
 
-*A rotating spotlight at the top of the scene, illuminating the spheres below. The angle of spotlight is small, so we can see a hard edge. [Image Description not included in alt text: Five dark gray spheres arranged linearly in front of a black background. There is a rotating spotlight of green color illuminating the spheres one by one.]*
+*A rotating spotlight at the top of the scene, illuminating the spheres below. The angle of spotlight is small, so we can see a hard edge.*
 
 Code for the above example:
 
@@ -175,9 +175,9 @@ This function will reset the lighting for the subsequent geometries. It affects 
 - Syntax — noLights()
 - Example:
 
-![Two spheres in front of the black background.](images/sanket-singh-5.gif)
+![Two spheres in front of the black background. The left sphere is red, while the right sphere oscillates between yellow and green color.](images/sanket-singh-5.gif)
 
-*Here, for 2 seconds, noLights() is applied to sketch, which removes the previously called red ambientLight() for the subsequently called sphere. [Image Description not included in alt text: Two spheres in front of the black background. The left sphere is red, while the right sphere oscillates between yellow and green color.]*
+*Here, for 2 seconds, noLights() is applied to sketch, which removes the previously called red ambientLight() for the subsequently called sphere.*
 
 Code for the above example:
 
@@ -234,7 +234,7 @@ Code for the above example:
 ```
 function setup() {
 createCanvas(windowWidth, windowHeight, WEBGL);
-setAttributes(‘antialias’, true);
+setAttributes('antialias', true);
 frustum(-1.5, 1.5, -0.3, 0.3, 0.5, 1000);
 }
 function draw() {

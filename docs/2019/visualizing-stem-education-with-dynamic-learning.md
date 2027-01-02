@@ -31,11 +31,11 @@ Throughout the summer, I added a variety of features that make the app suitable 
 - Supporting different account types (student, teacher, and standard/developer).
 - Creating profile pages that contain basic information about students so that teachers can manage their students more easily (pictured).
 
-![A screenshot that shows a login for a user profile, with a menu of options.](images/ashneel-das-2.png)
+![Dynamic Learning student profile page showing account type Student, school update form, and navigation menu](images/ashneel-das-2.png)
 
 *A user profile for a regular user*
 
-![A screenshot that shows a login for a user profile, with a menu of options.](images/ashneel-das-3.png)
+![Dynamic Learning teacher profile page showing account type Teacher, school update form, student search box, and navigation menu](images/ashneel-das-3.png)
 
 *A user profile for a teacher*
 

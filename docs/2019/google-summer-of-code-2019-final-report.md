@@ -8,7 +8,7 @@
 
 **Maintenance of Android mode: SDK Downloader/Updater, Emulator, Library Structure for Processing Android**
 
-![](images/deeraj-1.png)
+![Google Summer of Code and Processing logos side by side](images/deeraj-1.png)
 
 ## **Introduction**
 
@@ -50,11 +50,11 @@ The basic UX flow we designed for this section is as follows:
 2. [[FEAT] Pre-Downloader window, Path Selection for install, New UX](https://github.com/DeerajTheepshi/processing-android/pull/2)
 3. [[FIX] Locate SDK-Check for any platform > 26](https://github.com/DeerajTheepshi/processing-android/pull/6)
 
-![](images/deeraj-2.png)
+![Cannot find an Android SDK dialog with Download SDK automatically and Locate SDK path manually buttons](images/deeraj-2.png)
 
-![](images/deeraj-3.png)
+![SDK download window listing Android SDK packages to download and an installation path selector](images/deeraj-3.png)
 
-![](images/deeraj-4.png)
+![File chooser dialog titled Choose the location of the Android SDK](images/deeraj-4.png)
 
 *A)SDK Missing Window. B)Automatic Downloader C)Locate Manually*
 
@@ -77,7 +77,7 @@ The basic UX flow we designed for this section is as follows:
 
 1. [[FEAT] SDK Updater, Individual package updates,ProgressBar](https://github.com/DeerajTheepshi/processing-android/pull/9)
 
-![](images/deeraj-5.png)
+![SDK Updater window on the SDK Tools tab showing packages with checkboxes and available updates](images/deeraj-5.png)
 
 *A) SDK Updater — Tools tab B) SDK Updater — Platforms tab*
 
@@ -109,11 +109,11 @@ The basic UX flow we designed for this section is as follows:
 5. Creating an emulator consists of 2 steps: device selection and confirmation.
 6. Device selection requires the user to select the device that they wish to run their sketch on. It is then followed by a confirmation screen where confirming will create the emulator. After completion the user is taken back to emulator manager screen.
 
-![](images/deeraj-6.png)
+![Emulator Manager window with platform selector, AVD table, and Create, Delete, and Run buttons](images/deeraj-6.png)
 
-![](images/deeraj-7.png)
+![Create AVD wizard screen to select Phone or Wear device type and choose a device](images/deeraj-7.png)
 
-![](images/deeraj-8.png)
+![Create AVD confirmation screen displaying the selected AVD name, device, and system image](images/deeraj-8.png)
 
 *A) Emulator Manager B) Create Emulator C)Confirm Emulator*
 
