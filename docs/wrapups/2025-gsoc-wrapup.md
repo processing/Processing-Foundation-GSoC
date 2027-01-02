@@ -8,7 +8,7 @@ archived: "2026-03-09"
 
 ### Google Summer of Code 2025 — Wrap-Up and Mentor Summit
 
-In 2025, the Processing Foundation celebrated its thirteenth year of participation in Google Summer of Code (GSoC)! The primary goal of the GSoC program is to welcome new contributors to open-source software development. Out of a pool of about 150 submissions, 3 outstanding projects were [selected](https://medium.com/@ProcessingOrg/announcing-google-summer-of-code-2025-projects-6463d0e49470) to improve [p5.js](https://p5js.org/) coding experience. Each project was supported by mentors, and culminated in merged code and a public presentation at the [Open Assembly](https://processingfoundation.org/programs/open-assembly/) in 2025.
+In 2025, the Processing Foundation celebrated its thirteenth year of participation in Google Summer of Code (GSoC)! The primary goal of the GSoC program is to welcome new contributors to open-source software development. Out of a pool of about 150 submissions, 3 outstanding projects were [selected](https://medium.com/@ProcessingOrg/announcing-google-summer-of-code-2025-projects-6463d0e49470) to improve [p5.js](https://p5js.org/) coding experience. Each project was supported by mentors, and culminated in merged code and a public presentation at the [Open Assembly](https://processingfoundation.org/programs/open-assembly/2025/#speakers-grid) in 2025.
 
 **Project 1: [Context-Aware Autocomplete and Navigation for the p5.js Editor](https://youtu.be/TVIZhfxpnLg?si=nFr-nKhgC-LO7sXl)**
 
@@ -51,4 +51,4 @@ Want to support the Processing Foundation in this work? [Donate here](https://ww
 
 ---
 
-_Originally published on [Medium](https://medium.com/@ProcessingOrg/google-summer-of-code-2025-wrap-up-and-mentor-summit-d1e565e9fe1f). Archived 2026-03-09._
+_Originally published on [P5 BLOGS](https://processingfoundation.org/blog/announcing-google-summer-of-code-2025-projects/). Archived 2026-03-09._
