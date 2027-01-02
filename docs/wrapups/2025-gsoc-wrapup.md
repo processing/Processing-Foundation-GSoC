@@ -51,4 +51,4 @@ Want to support the Processing Foundation in this work? [Donate here](https://ww
 
 ---
 
-_Originally published on [PROCESSING FOUNDATION](https://processingfoundation.org/blog/google-summer-of-code-2025-wrap-up-and-mentor-summit/). Archived 2026-03-09._
+_Originally published on [PROCESSING FOUNDATION BLOG](https://processingfoundation.org/blog/google-summer-of-code-2025-wrap-up-and-mentor-summit/). Archived 2026-03-09._
