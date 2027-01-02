@@ -36,7 +36,7 @@ The following functionality was introduced:
 - How to save the user’s preferred language
 - Provide the actual translations in Spanish for the web page components
 
-[Click here for Work Product Report on Medium](/web/20251011135634/https://medium.com/processing-foundation/internationalization-and-spanish-localization-for-p5-js-web-editor-6140ade3f7df)
+[Click here for Work Product Report on Medium](https://processingfoundation.org/blog/internationalization-and-spanish-localization-for-p5js-web-editor/)
 
 [Click here for Github Repo](https://web.archive.org/web/20251011135634/https://github.com/oruburos/p5.js-web-editor)
 
@@ -64,7 +64,7 @@ I developed a mobile-friendly interface for the p5.js Web Editor. While lacking 
 
 **Inhwa Yeom** reached out to educators around the world, with the aim to contribute to documenting, showcasing, and sharing teaching experiences, specifically by re-using the existing features of p5js.org.
 
-She was mentored by [Qianqian Ye](https://web.archive.org/web/20251011135634/http://www.qianqian-ye.com/), who was a Processing Foundation Fellow in 2019. With Seonghyeon Kim, Inhwa was a [2020 Processing Foundation Fellow](/web/20251011135634/https://medium.com/processing-foundation/p5-js-for-ages-50-in-korea-50d47b5927fb).
+She was mentored by [Qianqian Ye](https://web.archive.org/web/20251011135634/http://www.qianqian-ye.com/), who was a Processing Foundation Fellow in 2019. With Seonghyeon Kim, Inhwa was a [2020 Processing Foundation Fellow](https://processingfoundation.org/blog/p5js-for-ages-50-in-korea/).
 
 ![Inhwa with black long hair, wearing a black T-shirt, is seated in front of a laptop at a desk. She looks to her left.](images/2020/img-005.jpg)
 
@@ -94,7 +94,7 @@ First, the FES now has a spellcheck system to identify errors resulting from spe
 
 Second, the FES can now detect global errors, even those which might not be directly related to p5.js. It can differentiate between errors that happened inside p5.js and those that happen in the user-sketch, while providing friendly messages and links to help in resolving the error. It can even simplify the stack trace of an error, highlighting only the important details.
 
-[Click here for Work Product Report on Medium](/web/20251011135634/https://medium.com/processing-foundation/extending-the-p5-js-friendly-error-system-8af80dd2d314)
+[Click here for Work Product Report on Medium](https://web.archive.org/web/20251011135634/https://medium.com/processing-foundation/extending-the-p5-js-friendly-error-system-8af80dd2d314)
 
 .
 
@@ -104,7 +104,7 @@ Second, the FES can now detect global errors, even those which might not be dire
 
 **Luis Morales-Navarro** worked to make p5.js more accessible by creating a describe() function that allows users to write their own text-based canvas descriptions. He will be updating, cleaning, simplifying, documenting, and preparing the p5.accessibility.js add-on for its integration into the p5.js library.
 
-Luis was mentored by [Kate Hollenbach](https://web.archive.org/web/20251011135634/http://www.katehollenbach.com/), with [Claire Kearney-Volpe](https://web.archive.org/web/20251011135634/http://www.takinglifeseriously.com/about.html) and Lauren McCarthy as advisors. This project continued work to make p5.js accessibility that Luis has contributed to for several years, including as a [Processing Foundation Fellow in 2018](/web/20251011135634/https://medium.com/processing-foundation/making-p5-js-accessible-e2ce366e05a0) with Mathura Govindarajan.
+Luis was mentored by [Kate Hollenbach](https://web.archive.org/web/20251011135634/http://www.katehollenbach.com/), with [Claire Kearney-Volpe](https://web.archive.org/web/20251011135634/http://www.takinglifeseriously.com/about.html) and Lauren McCarthy as advisors. This project continued work to make p5.js accessibility that Luis has contributed to for several years, including as a [Processing Foundation Fellow in 2018](https://processingfoundation.org/blog/making-p5js-accessible/) with Mathura Govindarajan.
 
 ![A person with long hair and beard and wearing glasses looks at the camera.](images/2020/img-010.jpg)
 
@@ -146,7 +146,7 @@ Juan was mentored by [Jonathan Kaufman](https://web.archive.org/web/202510111356
 
 Processing brings an easier way for users to build and draw new applications, simplifying the fundamentals of computer programming. Swift Processing aims to bring these features into the iOS environment in order to simplify IOS development and give a creative outlet. The Swift Processing library is at its early stage of development, currently being developed by Jon Kaufman, creating a beginner-friendly abstraction for native iOS APIs within Swift Processing.
 
-[Click here for the Work Product Report on Medium](/web/20251011135634/https://medium.com/processing-foundation/swift-processing-library-development-99295f595d21)
+[Click here for the Work Product Report on Medium](https://web.archive.org/web/20251011135634/https://medium.com/processing-foundation/swift-processing-library-development-99295f595d21)
 
 .
 
@@ -168,7 +168,7 @@ Main work includes:
 4. Solve existing renderer and Android API issues
 5. Restructuring the codebase
 
-Currently I am the sole maintainer of the migrated codebase. The hope is that next summer’s GSoC student can take over as the maintainer and expand the codebase to Multiplatform library and implement in iOS as well. I have well documented my work and the errors that I faced throughout the summer. The future scope of the project is in my final [Work Product Report on Medium](/web/20251011135634/https://medium.com/@ranaaditya/google-summer-of-code20-final-progress-report-7738aaaf6b1f).
+Currently I am the sole maintainer of the migrated codebase. The hope is that next summer’s GSoC student can take over as the maintainer and expand the codebase to Multiplatform library and implement in iOS as well. I have well documented my work and the errors that I faced throughout the summer. The future scope of the project is in my final [Work Product Report on Medium](https://web.archive.org/web/20251011135634/https://medium.com/@ranaaditya/google-summer-of-code20-final-progress-report-7738aaaf6b1f).
 
 Also, [click here for a document specifying how to proceed for other issues](https://web.archive.org/web/20251011135634/https://ranaaditya.github.io/GSoC2020/GSoC_Visual_Outcomes.pdf).
 
@@ -204,7 +204,7 @@ For my p5.js project I expanded the p5.js showcase to go from six entries to 60!
 
 Currently I am the sole maintainer of the p5.js 2020 showcase repo and it exists within my GitHub account. The hope is that next summer’s GSoC student can take over as the maintainer, or work to expand the showcase into an official repo/system that can be maintained by a team of people. Another goal is to make sure that the showcase is accessible to everyone. I hope that the showcase can be continuously expanded as a celebration of people’s work.
 
-[Click here for](/web/20251011135634/https://medium.com/processing-foundation/increasing-the-organization-and-scope-of-the-p5-js-showcase-7193ef558c5a)[Medium Post](/web/20251011135634/https://medium.com/@connie_liu/increasing-the-organization-and-scope-of-the-p5-js-showcase-7193ef558c5a)
+[Click here for](https://web.archive.org/web/20251011135634/https://medium.com/processing-foundation/increasing-the-organization-and-scope-of-the-p5-js-showcase-7193ef558c5a)[Medium Post](https://web.archive.org/web/20251011135634/https://medium.com/processing-foundation/increasing-the-organization-and-scope-of-the-p5-js-showcase-7193ef558c5a)
 
 [Click here for](https://web.archive.org/web/20251011135634/https://github.com/processing/p5.js/blob/main/contributor_docs/project_wrapups/connieliu_gsoc_2020.md)[Work Product Report](https://web.archive.org/web/20251011135634/https://github.com/processing/p5.js/blob/main/contributor_docs/project_wrapups/connieliu_gsoc_2020.md)
 
@@ -240,4 +240,4 @@ Laying the foundation for the Server Side or Headless Testing** **using KARMA Js
 
 ---
 
-*Originally published on [Medium](https://medium.com/processing-foundation/google-summer-of-code-2020-wrap-up-post-14dd16d4e9be). Archived 2026-03-09.*
+*Originally published on [Medium](https://processingfoundation.org/blog/google-summer-of-code-2020-wrap-up-post/). Archived 2026-03-09.*
